@@ -1,0 +1,36 @@
+/* The Lighthouse Keeper's Last Night — page shell.
+   The game itself is one canvas; this sheet only centres it on a dusk-dark page. */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #0c1d22;
+  overflow: hidden;
+}
+
+.stage {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#game {
+  display: block;
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: auto;
+  max-height: 100vh;
+  aspect-ratio: 16 / 9;
+  cursor: default;
+  box-shadow: 0 0 60px rgba(0, 0, 0, 0.6);
+}
+
+/* Read aloud, never shown: the status line screen readers announce. */
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
